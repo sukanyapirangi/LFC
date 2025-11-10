@@ -1,0 +1,10 @@
+POST http://localhost:5000/api/players
+Content-Type: application/json
+
+{
+  "name": "aman Kumar",
+  "age": 22,
+  "position": "Goalkeeper",
+  "phone": "9647854532",
+  "email": "aman@gmail.com"
+}
